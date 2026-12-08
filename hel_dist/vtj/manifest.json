@@ -1,0 +1,31 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-hobby",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Hobby",
+  "assetsLibrary": "MeltCompsVue3HobbyMaterial",
+  "components": [
+    "HobbyActivityHeatmap",
+    "HobbyActivityStreak",
+    "HobbyProgramCard",
+    "HobbyProgramProgress",
+    "HobbyOneRepMaxChart",
+    "HobbyProgramOutline",
+    "HobbyTrainingVolumeChart",
+    "HobbyWeightProgressionChart",
+    "HobbyWorkoutTimer",
+    "HobbyEquipmentPicker",
+    "HobbyExerciseCard",
+    "HobbyMuscleMap",
+    "HobbyExerciseDetail",
+    "HobbyWorkoutSetRow",
+    "HobbyWorkoutSetEditor",
+    "HobbyExercisePicker",
+    "HobbyWorkoutList",
+    "HobbySessionSteps",
+    "HobbyWorkoutHistory"
+  ],
+  "material": "d4196b432b413ab5/material.js",
+  "hel": "d4196b432b413ab5/hel.js",
+  "umd": "d4196b432b413ab5/umd.js"
+}
